@@ -148,7 +148,7 @@ if [ ! -f "$BAPSYSINFO" ]; then
 
     #set the station call sign
     N0CALL=$(yad --form --width=420 --text-align=center --title="73 Linux" --center \
-        --title="Amature Radio Callsign Required" --center --image="$LOGO" \
+        --title="Amateur Radio Callsign Required" --center --image="$LOGO" \
         --field="Call Sign" \
         --field="<b>Required</b>":LBL)
 
